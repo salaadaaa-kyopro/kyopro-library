@@ -13,7 +13,7 @@ using namespace atcoder;
 #endif
 
 # pragma GCC optimize("O3,unroll-loops")
-# pragma GCC target("sse,sse2,sse3,ssse3,sse4,popcnt,abm,mmx,avx,avx2,tune=native")
+# pragma GCC target("sse,sse2,sse3,ssse3,sse4,popcnt,abm,mmx,avx,avx2")
 
 using namespace std;
 using ll = long long;
