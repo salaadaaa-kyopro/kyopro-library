@@ -1,3 +1,4 @@
+// https://github.com/salaadaaa-kyopro/kyopro-library.git
 #include "pch.hpp"
 
 void solve(void){
